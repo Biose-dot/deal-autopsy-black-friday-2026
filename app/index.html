@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Autopsy — Black Friday deals, cut open before you buy</title>
+<meta name="description" content="45 real Black Friday 2026 deals, each price-checked on 27 Nov 2026 and given an honest verdict: true low, strong price, routine sale or inflated anchor.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="kicker">BLACK FRIDAY &middot; 27 NOV 2026 &middot; PRICES CHECKED 10:30 UTC</p>
+    <h1>DEAL <span>AUTOPSY</span></h1>
+    <p class="tagline">We cut every Black Friday price open before you buy it. A sale is not a bargain until the numbers survive the examination.</p>
+  </div>
+</header>
+
+<main id="app">
+  <section class="stats" id="stats" aria-label="Sale summary"></section>
+
+  <section class="legend" aria-label="How to read a verdict">
+    <h2>How to read a verdict</h2>
+    <ul>
+      <li><span class="badge v-true">TRUE LOW</span> Lowest price ever seen for this product.</li>
+      <li><span class="badge v-strong">STRONG PRICE</span> Well below its usual street price.</li>
+      <li><span class="badge v-routine">ROUTINE SALE</span> A normal seasonal cut, no better than last year.</li>
+      <li><span class="badge v-inflated">INFLATED ANCHOR</span> The &ldquo;was&rdquo; price is padded. The deal is weaker than it looks.</li>
+    </ul>
+  </section>
+
+  <section class="controls" aria-label="Find a deal">
+    <label class="search-label">Search
+      <input id="search" type="search" placeholder="Try &ldquo;AirPods&rdquo;, &ldquo;OLED&rdquo;, &ldquo;Dyson&rdquo;&hellip;" autocomplete="off">
+    </label>
+    <label>Category
+      <select id="category">
+        <option value="">All categories</option>
+      </select>
+    </label>
+    <label>Store
+      <select id="store">
+        <option value="">All stores</option>
+      </select>
+    </label>
+    <label>Discount
+      <select id="discount">
+        <option value="0">Any discount</option>
+        <option value="30">30% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label>Verdict
+      <select id="verdict">
+        <option value="">All verdicts</option>
+        <option value="TRUE LOW">True lows only</option>
+        <option value="STRONG PRICE">Strong prices</option>
+        <option value="ROUTINE SALE">Routine sales</option>
+        <option value="INFLATED ANCHOR">Inflated anchors</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort">
+        <option value="verdict">Best verdict first</option>
+        <option value="pct">Biggest % off</option>
+        <option value="saved">Most dollars saved</option>
+        <option value="price">Lowest price</option>
+      </select>
+    </label>
+  </section>
+
+  <p class="count" id="count" role="status"></p>
+
+  <section class="deals" id="deals" aria-label="Deals"></section>
+
+  <section class="compare" id="compare" aria-label="Same product, two stores"></section>
+
+  <section class="method" aria-label="How prices were checked">
+    <h2>How this board was built</h2>
+    <p>Every deal on this page was found and price-checked by the maker on Black Friday, 27 November 2026, between 10:00 and 10:30 UTC, reading the price at the named store or in a deals source that names the store. Each card shows when its price was checked and where it was read. Prices move all day on Black Friday — always confirm the price at checkout before you buy.</p>
+    <p>Verdicts are the maker's honest reading of the evidence: a <strong>TRUE LOW</strong> is the lowest price the product has ever sold for; a <strong>ROUTINE SALE</strong> only matches last year's price; an <strong>INFLATED ANCHOR</strong> means the store's &ldquo;was&rdquo; price is a padded comparable value, not what shoppers actually paid.</p>
+    <p>Deal Autopsy is an independent guide. It is not affiliated with Amazon, Best Buy, Walmart, Target, or any store named here.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Deal Autopsy &middot; Black Friday 2026 &middot; 46 deals checked 27 Nov 2026, 10:30 UTC &middot; Prices in US dollars.</p>
+</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button class="modal-close" id="modal-close" type="button">Close &times;</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+</body>
+</html>
